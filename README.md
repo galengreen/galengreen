@@ -1,17 +1,21 @@
-# Galen Green
+<p align="center">
+  <a href="https://galen.green">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+      <img alt="Galen Green — AI & Agent Systems" src="./assets/header-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>
 
-**Software Engineer · AI & Agent Tooling · Wellington, NZ**
+Software & AI engineer fresh out of Victoria University of Wellington (BE Software Engineering, specialising in AI — Nov 2026), now building agentic systems at [**Autohive**](https://autohive.com).
 
-Software engineer building AI applications, agent tooling, and experimental projects around how people work with AI, including tools like Kea and Manta. Software Engineering graduate from Victoria University of Wellington (Nov 2026), specialising in Artificial Intelligence.
-
-I like building hands-on: diving into new ideas, breaking things, and shipping software that's fast, thoughtful, and built for the people actually using it. Off the clock, I forge Damascus chef's knives, do leatherwork, and hike around New Zealand with a Fujifilm X-T4.
-
-[galen.green](https://galen.green) · [LinkedIn](https://www.linkedin.com/in/galen-green-dev/) · [X](https://x.com/Galen__Green) · [Instagram](https://www.instagram.com/galengreen.space/)
+Obsessed with climbing levels of abstraction with AI — building agent platforms, AI tooling, and side projects like [**Kea**](https://kea.galen.green) and **Manta** to see how far one person and a fleet of agents can go.
 
 ---
 
-### Languages and Tools
+**Stack** &nbsp; `TypeScript` · `Rust` · `Swift` · `Python` · `Vue` · `React` · `Docker` · `Linux`
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,rust,swift,py,vue,react,nodejs,docker,linux,git" alt="Languages and Tools" />
-</p>
+**Offline** &nbsp; Forging Damascus chef's knives, leatherwork, and hiking around Aotearoa with a Fujifilm X-T4.
+
+**Find me** &nbsp; [galen.green](https://galen.green) · [X (@Galen__Green)](https://x.com/Galen__Green) · [LinkedIn](https://www.linkedin.com/in/galen-green-dev/) · [Instagram](https://www.instagram.com/galengreen.space/)

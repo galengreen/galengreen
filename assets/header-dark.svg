@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 176" width="840" height="176" fill="none">
+  <defs>
+    <pattern id="dots-dark" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#262626"/>
+    </pattern>
+    <linearGradient id="fade-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="1"/>
+      <stop offset="55%" stop-color="#0d1117" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="839" height="175" rx="14" fill="#0d1117" stroke="#262626"/>
+  <rect x="1" y="1" width="838" height="174" rx="13.5" fill="url(#dots-dark)"/>
+  <rect x="1" y="1" width="838" height="174" rx="13.5" fill="url(#fade-dark)"/>
+
+  <!-- GG Hexagon Monogram -->
+  <svg x="34" y="42" width="80" height="92" viewBox="0 0 349 397">
+    <g transform="matrix(1,0,0,1,176.297693,198.41636)">
+      <g transform="matrix(-1.083384,0,0,-1.083384,-2,0)">
+        <path d="M155.906,90.012L155.906,-90.012L0,-180.024L-155.906,-90.012L-155.906,90.012L0,180.024L155.906,90.012Z" fill="#f5f5f5"/>
+        <path d="M70.866,-40.915L70.866,-8.183L14.173,24.549L14.173,-139.11L127.559,-73.646L127.559,73.646L14.173,139.11L14.173,73.646L42.52,57.28L42.52,90.012L99.213,57.28L99.213,-57.28L42.52,-90.012L42.52,-24.549L70.866,-40.915Z" fill="#0d1117"/>
+        <path d="M-99.213,40.915L-99.213,57.28L-42.52,90.012L-42.52,-90.012L-99.213,-57.28L-99.213,-40.915L-70.866,-24.549L-70.866,8.183L-127.559,-24.549L-127.559,-73.646L-14.173,-139.11L-14.173,139.11L-127.559,73.646L-127.559,24.549L-99.213,40.915Z" fill="#0d1117"/>
+      </g>
+    </g>
+  </svg>
+
+  <!-- Main Text -->
+  <text x="142" y="76" fill="#f5f5f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.6">Galen Green</text>
+  <text x="142" y="106" fill="#a3a3a3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400">AI &amp; Agent Systems · Wellington, New Zealand</text>
+
+  <!-- Status Pill -->
+  <circle cx="148" cy="134" r="4" fill="#39d353"/>
+  <text x="160" y="138" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13">autohive · kea.galen.green · galen.green</text>
+</svg>
