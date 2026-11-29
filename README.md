@@ -1,28 +1,17 @@
-<div align="center">
-  <a href="https://galen.green">
-    <img src="https://galen.green/Logo.svg" width="52" alt="Galen Green" />
-  </a>
+# Galen Green
 
-  <h1>Galen Green</h1>
+**Software Engineer · AI & Agent Tooling · Wellington, NZ**
 
-  <p>
-    Building AI tools, agent workflows, and whatever else I want to exist.<br />
-    <sub>Wellington, New Zealand</sub>
-  </p>
+Software engineer building AI applications, agent tooling, and experimental projects around how people work with AI, including tools like Kea and Manta. Software Engineering graduate from Victoria University of Wellington (Nov 2026), specialising in Artificial Intelligence.
 
-  <p>
-    <a href="https://galen.green"><b>galen.green</b></a> &nbsp;·&nbsp;
-    <a href="https://x.com/Galen__Green">X</a> &nbsp;·&nbsp;
-    <a href="https://www.linkedin.com/in/galen-green-dev/">LinkedIn</a> &nbsp;·&nbsp;
-    <a href="https://www.instagram.com/galengreen.space/">Instagram</a>
-  </p>
-</div>
+I like building hands-on: diving into new ideas, breaking things, and shipping software that's fast, thoughtful, and built for the people actually using it. Off the clock, I forge Damascus chef's knives, do leatherwork, and hike around New Zealand with a Fujifilm X-T4.
 
-<br />
+[galen.green](https://galen.green) · [LinkedIn](https://www.linkedin.com/in/galen-green-dev/) · [X](https://x.com/Galen__Green) · [Instagram](https://www.instagram.com/galengreen.space/)
 
-```text
-focus      ai applications · agent tooling · experimental side projects
-lately     kea, manta, and whatever rabbit hole is next
-stack      typescript · rust · swift
-offline    damascus knives · leatherwork · fujifilm x-t4
-```
+---
+
+### Languages and Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,rust,swift,py,vue,react,nodejs,docker,linux,git" alt="Languages and Tools" />
+</p>
